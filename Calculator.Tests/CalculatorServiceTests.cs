@@ -38,7 +38,7 @@ public class CalculatorServiceTests
     [Fact]
     public void Multyply_ReturnsCorrect()
     {
-        var result = _calculator.Multiply(5, 3);
+        var result = _calculator.Multiply(5, 4);
         Assert.Equal(15, result);
 
     }
