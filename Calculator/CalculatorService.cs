@@ -26,5 +26,10 @@ namespace Calculator
         public int Multiply(int a, int b) { 
             return a * b;
         }
+
+        public int Modul(int a, int b) { 
+            return a % b;
+        }
+
     }
 }

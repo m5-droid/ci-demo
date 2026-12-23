@@ -42,4 +42,12 @@ public class CalculatorServiceTests
         Assert.Equal(15, result);
 
     }
+
+    [Fact]
+    public void Mod_ReturnsCorrect()
+    {
+        var result = _calculator.Modul(10, 5);
+        Assert.Equal(0, result);
+
+    }
 }
