@@ -41,5 +41,5 @@ jobs:
          dotnet-version: '8.x'
          
     - name: Test
-      run: dotnet test
+      run: dotnet test --no-build
   
