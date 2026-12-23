@@ -23,7 +23,7 @@ public class CalculatorServiceTests
     [Fact]
     public void Subtract_ReturnsCorrect()
     {
-        var result = _calculator.Subtract(5, 4);
+        var result = _calculator.Subtract(5, 3);
         Assert.Equal(2, result);
     }
 
@@ -38,7 +38,7 @@ public class CalculatorServiceTests
     [Fact]
     public void Multyply_ReturnsCorrect()
     {
-        var result = _calculator.Multiply(5, 4);
+        var result = _calculator.Multiply(5, 3);
         Assert.Equal(15, result);
 
     }
